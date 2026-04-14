@@ -9,6 +9,6 @@ Prioriza siempre la **web oficial** de cada distribución y, cuando sea posible,
 - Manual o documentación consultada. URL.
 
 ## Fuentes utilizadas por el grupo
--  
--  
--  
+-  https://lubuntu.me
+-  https://antixlinux.com
+-  https://kolibrios.org/es

@@ -5,32 +5,31 @@
 ## 1. Identificación del equipo
 - **Marca y modelo:** HP Compaq dc7800
 - **Número o variante del equipo (si aparece):**  
-- **Ubicación o identificación en el aula:**  
+- **Ubicación o identificación en el aula:** PC05 
 
 ## 2. Procesador
 - **Modelo de CPU:**  
-- **Número de núcleos (si se conoce):**  
-- **Arquitectura observada o probable:**  
+- **Número de núcleos (si se conoce):** 2 núcleos 
+- **Arquitectura observada o probable:** mATX 
 
 ## 3. Memoria RAM
-- **Cantidad total instalada:**  
-- **Tipo de memoria (si se conoce):**  
+- **Cantidad total instalada:** 2GB 
+- **Tipo de memoria (si se conoce):** DDR2 
 
 ## 4. Almacenamiento
-- **Tipo de unidad (HDD/SSD):**  
-- **Capacidad:**  
-- **Observaciones:**  
+- **Tipo de unidad (HDD/SSD):** HDD
+- **Capacidad:** 160GB
+- **Observaciones:** 
 
 ## 5. Arranque y firmware
-- **¿Se ha observado BIOS o UEFI?:**  
-- **Observaciones del menú de arranque:**  
-- **Comentarios sobre el particionado previsto:**  
+- **¿Se ha observado BIOS o UEFI?:** Sí
+- **Observaciones del menú de arranque:** No tiene sistema operativo
+- **Comentarios sobre el particionado previsto:**
 
 ## 6. Puertos y conectividad
-- **USB disponibles:**  
-- **Red:**  
-- **Otros datos relevantes:**  
+- **USB disponibles:** Sí 
+- **Red:** Sí
+- **Otros datos relevantes:** Una ranura de RAM parecía no funcionar
 
 ## 7. Valoración inicial
-Escribe aquí una valoración del equipo, por ejemplo:  
-“Se trata de un equipo antiguo, por lo que conviene seleccionar distribuciones ligeras y preparar varias opciones por si alguna ISO presenta problemas durante el arranque o la instalación.”
+Al tratarse de un equipo de sobremesa algo viejo y con años de uso a sus espaldas, lo ideal sería usar sistemas operativos con capacidades inferiores a los actuales y más ligeros. En este caso usaremos 2 distros de Linux que nos pueden servir y una de cosecha propia (kolibri OS).

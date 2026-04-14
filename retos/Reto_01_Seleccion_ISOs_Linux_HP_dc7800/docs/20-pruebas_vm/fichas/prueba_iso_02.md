@@ -1,30 +1,30 @@
 # Prueba ISO 02
 
 ## 1. Datos generales
-- **Nombre de la ISO probada:**  
-- **Fecha:**  
-- **Software de virtualización:**  
+- **Nombre de la ISO probada:** AntiX 
+- **Fecha:** 14/04/2026  
+- **Software de virtualización:** VirtualBox 
 
 ## 2. Configuración de la VM
-- **CPU asignada:**  
-- **RAM asignada:**  
-- **Disco virtual:**  
-- **Tipo de arranque configurado:**  
+- **CPU asignada:** 2 núcleos  
+- **RAM asignada:** 2 GB 
+- **Disco virtual:** 20 GB 
+- **Tipo de arranque configurado:** Install AntiX Linux 
 - **Otras opciones relevantes:**  
 
 ## 3. Resultado del arranque
-Describe aquí qué ha pasado al arrancar la ISO.
+Aparece un menú con varias opciones, entre las que te permiten instalarlo.
 
 ## 4. Resultado del instalador
-Describe aquí si ha entrado al instalador y cómo se ha comportado.
+Te manda al escritorio y hay un icono donde pone Install AntiX
 
 ## 5. Resultado final
-Explica si la instalación se ha completado y si el sistema arranca.
+Se ha completado e instalado correctamente.
 
 ## 6. Capturas relacionadas
-- `assets/img/21-vm_iso_02/iso-02-arranque.png`
-- `assets/img/21-vm_iso_02/iso-02-instalador.png`
-- `assets/img/21-vm_iso_02/iso-02-resultado.png`
+- ![Arranque](../../../assets/img/21-vm_iso_02/Arranque.PNG "Arranque")
+- ![Instalador](../../../assets/img/21-vm_iso_02/Instalador.PNG "Instalador")
+- ![Resultado](../../../assets/img/21-vm_iso_02/Resultado.PNG "Resultado")
 
 ## 7. Valoración
-Indica si esta ISO parece adecuada para el HP real.
+Es perfecta para el HP real porque este es casi 100% seguro que no da problemas.

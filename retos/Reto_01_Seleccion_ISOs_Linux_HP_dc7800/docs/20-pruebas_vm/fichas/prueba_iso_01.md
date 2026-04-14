@@ -1,30 +1,30 @@
 # Prueba ISO 01
 
 ## 1. Datos generales
-- **Nombre de la ISO probada:**  
-- **Fecha:**  
-- **Software de virtualización:**  
+- **Nombre de la ISO probada:** Lubuntu
+- **Fecha:** 13/04/2026  
+- **Software de virtualización:** VirtualBox 
 
 ## 2. Configuración de la VM
-- **CPU asignada:**  
-- **RAM asignada:**  
-- **Disco virtual:**  
-- **Tipo de arranque configurado:**  
+- **CPU asignada:** 2 núcleos 
+- **RAM asignada:** 2 GB 
+- **Disco virtual:** 25 GB
+- **Tipo de arranque configurado:** Install Lubuntu 
 - **Otras opciones relevantes:**  
 
 ## 3. Resultado del arranque
-Describe aquí qué ha pasado al arrancar la ISO.
+Que se abre el instalador de Lubuntu.
 
 ## 4. Resultado del instalador
-Describe aquí si ha entrado al instalador y cómo se ha comportado.
+Ha entrado y después de configurar opciones de fecha/hora/teclado y usuario, se instala en disco.
 
 ## 5. Resultado final
-Explica si la instalación se ha completado y si el sistema arranca.
+Se ha completado con exito y al reiniciar, arranca correctamente.
 
 ## 6. Capturas relacionadas
-- `assets/img/20-vm_iso_01/iso-01-arranque.png`
-- `assets/img/20-vm_iso_01/iso-01-instalador.png`
-- `assets/img/20-vm_iso_01/iso-01-resultado.png`
+- ![Arranque](../../../assets/img/20-vm_iso_01/Arranque.PNG "Arranque")
+- ![Instalador](../../../assets/img/20-vm_iso_01/Instalador.PNG "Instalador")
+- ![Resultado](../../../assets/img/20-vm_iso_01/Resultado.PNG "Resultado")
 
 ## 7. Valoración
-Indica si esta ISO parece adecuada para el HP real.
+Es buena para este equipo y pone al límite las capacidades del PC.

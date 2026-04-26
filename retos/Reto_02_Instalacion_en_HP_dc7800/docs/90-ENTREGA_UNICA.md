@@ -56,9 +56,9 @@ Esta en este orden debido a los recursos que consume cada iso el que menos Puppy
 
 ## 4. Evidencias
 - Captura o foto del proceso de instalación de Ventoy:
-  ![VENTOY](../../../assets/img/10-ventoy_preparado/funcionamiento.png "Img")
+
 - Captura o foto del contenido del USB ya preparado:
-  ![CONTEN](../../../assets/img/10-ventoy_preparado/ventoy.png "Img")
+
 - Observaciones:rufus permite solo tener una iso booteable a la vez y nada mas ,aunque,tiene mayor compatibilidad con equipos antiguos
 
 ## 5. Valoración
@@ -87,7 +87,7 @@ La preparacion fue sencilla ya que lo unico a hacer es darle a un boton y selecc
 
 ## Evidencias
 - Captura del explorador mostrando las 3 ISOs copiadas:
-  ![CONTEN](../../../assets/img/10-ventoy_preparado/evidencia.png "Img")
+
 - Captura del menú de Ventoy donde aparezcan las 3 ISOs:
 
 # Intento de instalación 1
@@ -103,7 +103,7 @@ La preparacion fue sencilla ya que lo unico a hacer es darle a un boton y selecc
 - ¿La ISO arrancó correctamente?
   Si
 - Evidencia:
-  ![Evidencia](../../../assets/img/20-intento_iso_01/arranque.jpg "Img")
+
 ## 3. Instalación
 
 - ¿Se llegó al instalador?
@@ -135,11 +135,12 @@ Se continua con esta ya que funciona
 
 ## 8. Evidencias
 - Captura de arranque:
-  ![Evidencia](../../../assets/img/20-intento_iso_01/arranque.jpg "Img")
+  ![Evidencia](../assets/img/20-intento_iso_01/arranque.jpg "Img")
 - Captura del instalador:
-  ![Evidencia](../../../assets/img/20-intento_iso_01/instalacion(2).jpg "Img")
+  ![Evidencia](../assets/img/20-intento_iso_01/instalacion.jpg "Img")
+  ![Evidencia](../assets/img/20-intento_iso_01/instalacion(2).jpg "Img")
 - Captura del resultado final o del error:
-  
+  ![Evidencia](../assets/img/20-intento_iso_01/Instalación.jpeg "Img")
 # Intento de instalación 2
 
 ## 1. Datos básicos
@@ -264,9 +265,9 @@ Indica si se continúa con esta ISO o se pasa a la siguiente, y explica por qué
 
 ## 5. Evidencias clave
 - Foto o captura del menú de arranque:
-  ![Evidencia](../../../assets/img/20-intento_iso_01/si.jpg "Img")
+  ![Evidencia](../assets/img/20-intento_iso_01/si.jpg "Img")
 - Foto o captura del menú de Ventoy:
-  ![Evidencia](../../../assets/img/20-intento_iso_01/arranque.jpg "Img")
+  ![Evidencia](../assets/img/20-intento_iso_01/arranque.jpg "Img")
 - Foto o captura del sistema ya instalado:
 
 # Sistema instalado · Evidencia final
@@ -278,10 +279,10 @@ Indica si se continúa con esta ISO o se pasa a la siguiente, y explica por qué
 - Arquitectura: x64
 
 ## Evidencias obligatorias
-   ![Arranque](../assets/img/20-intento_iso_01/arranque.jpg "Arranque")
-   ![Arranque](../assets/img/20-intento_iso_01/arranque.jpg "Arranque")
-   ![Instalación](../assets/img/20-intento_iso_01/instalacion(2).jpg "Instalación")
-
+  ![Arranque](../assets/img/20-intento_iso_01/arranque.jpg "Arranque")
+  ![Instalación](../assets/img/20-intento_iso_01/instalacion.jpg "Instalación")
+  ![Instalación](../assets/img/20-intento_iso_01/instalacion(2).jpg "Instalación")
+  ![Instalado](../assets/img/20-intento_iso_01/Instalación.jpeg "Instalado")
 ## Estado del equipo al finalizar
 - ¿Arranca sin el USB?
   Si
